@@ -4,6 +4,42 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="description" content="司末 Simo 的体验设计作品档案：3D 悬挂式 MP3、实体卡带、日式 OBI CD 盒与像素法斗桌宠。">
+  <meta name="simo-build" content="7c2b040d3d10">
+  <script>
+    (() => {
+      if (!/^https?:$/.test(location.protocol)) return;
+      const cur = document.querySelector('meta[name="simo-build"]')?.getAttribute('content') || '';
+      const origSearch = location.search;
+      try {
+        const clean = new URLSearchParams(origSearch);
+        if (clean.has('_r')) {
+          clean.delete('_r');
+          const qs = clean.toString();
+          history.replaceState(history.state, '', location.pathname + (qs ? `?${qs}` : '') + location.hash);
+        }
+      } catch (_) {}
+      if (!cur || cur === 'pending') return;
+      const guardKey = 'simo_build_reloaded_v1';
+      fetch(`version.json?_=${Date.now()}`, { cache: 'no-store' })
+        .then((res) => (res.ok ? res.json() : null))
+        .then((data) => {
+          const next = typeof data?.v === 'string' ? data.v.trim() : '';
+          if (!next) return;
+          if (next === cur) {
+            try { sessionStorage.removeItem(guardKey); } catch (_) {}
+            return;
+          }
+          let lastTried = '';
+          try { lastTried = sessionStorage.getItem(guardKey) || ''; } catch (_) {}
+          if (lastTried === next) return;
+          try { sessionStorage.setItem(guardKey, next); } catch (_) {}
+          const params = new URLSearchParams(origSearch);
+          params.set('_r', next);
+          location.replace(`${location.pathname}?${params.toString()}${location.hash}`);
+        })
+        .catch(() => {});
+    })();
+  </script>
   <title>Simo — A Collection of Design</title>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Simo — A Collection of Design">
