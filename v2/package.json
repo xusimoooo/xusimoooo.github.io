@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "name": "simo-portfolio",
+  "dependencies": {
+    "@neondatabase/serverless": "1.2.2"
+  }
+}
