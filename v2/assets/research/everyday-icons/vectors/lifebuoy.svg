@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 386 386" role="img" aria-label="救生圈">
+<title>救生圈</title>
+<defs>
+<radialGradient id="lifebuoy-white" gradientUnits="userSpaceOnUse" cx="193.3" cy="193.7" r="160"><stop offset=".49" stop-color="#ccafbc"/><stop offset=".56" stop-color="#e2d4db"/><stop offset=".67" stop-color="#f7f6f6"/><stop offset=".79" stop-color="#fff"/><stop offset=".9" stop-color="#f1edef"/><stop offset="1" stop-color="#c9afb9"/></radialGradient>
+<radialGradient id="lifebuoy-red" gradientUnits="userSpaceOnUse" cx="193.3" cy="193.7" r="160"><stop offset=".49" stop-color="#bd0e19"/><stop offset=".54" stop-color="#da1119"/><stop offset=".64" stop-color="#f5332c"/><stop offset=".76" stop-color="#ff5148"/><stop offset=".91" stop-color="#f52828"/><stop offset="1" stop-color="#cd121b"/></radialGradient>
+<linearGradient id="lifebuoy-shade" gradientUnits="userSpaceOnUse" x1="117" y1="53" x2="114" y2="325"><stop offset="0" stop-color="#fffcf7" stop-opacity=".27"/><stop offset=".52" stop-color="#fff" stop-opacity="0"/><stop offset=".76" stop-color="#a06485" stop-opacity=".06"/><stop offset="1" stop-color="#831139" stop-opacity=".13"/></linearGradient>
+<radialGradient id="lifebuoy-shine" gradientUnits="userSpaceOnUse" cx="112" cy="84" r="72" gradientTransform="translate(112 84) rotate(-42) scale(1 0.51) translate(-112 -84)"><stop offset="0" stop-color="#fff" stop-opacity=".57"/><stop offset=".35" stop-color="#fff" stop-opacity=".26"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<radialGradient id="lifebuoy-light" gradientUnits="userSpaceOnUse" cx="264" cy="272" r="65" gradientTransform="translate(264 272) rotate(-42) scale(1 0.37) translate(-264 -272)"><stop offset="0" stop-color="#fff" stop-opacity=".52"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<clipPath id="lifebuoy-ring"><path d="M33.3 193.7a160 160 0 1 0 320 0a160 160 0 1 0-320 0Z M114.7 193.7a78.6 78.6 0 1 0 157.2 0a78.6 78.6 0 1 0-157.2 0Z" fill="#fff" fill-rule="evenodd" clip-rule="evenodd"/></clipPath>
+<filter id="lifebuoy-spec" color-interpolation-filters="sRGB" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<g clip-path="url(#lifebuoy-ring)">
+<rect width="386" height="386" fill="url(#lifebuoy-white)" />
+<path d="M193.3 193.7L0 107V0H104Z M193.3 193.7L282 0H386V106Z M193.3 193.7L386 282V386H282Z M193.3 193.7L105 386H0V282Z" fill="url(#lifebuoy-red)" />
+<rect width="386" height="386" fill="url(#lifebuoy-shade)" />
+<rect width="386" height="386" fill="url(#lifebuoy-shine)" />
+<rect width="386" height="386" fill="url(#lifebuoy-light)" />
+<path d="M70 139Q92 87 148 65M246 291Q282 272 299 235" fill="none" stroke="#fff" stroke-width="10" filter="url(#lifebuoy-spec)" opacity=".28"/>
+</g>
+</svg>

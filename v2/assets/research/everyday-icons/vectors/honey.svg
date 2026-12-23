@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 386 386" role="img" aria-label="蜂蜜罐">
+<title>蜂蜜罐</title>
+<defs>
+<radialGradient id="honey-glass" gradientUnits="userSpaceOnUse" cx="183" cy="194" r="145" gradientTransform="translate(183 194) rotate(0) scale(1 1.26) translate(-183 -194)"><stop offset="0" stop-color="#ffdeb8"/><stop offset=".63" stop-color="#ffdaa0"/><stop offset=".78" stop-color="#ffd392"/><stop offset=".9" stop-color="#edab5d"/><stop offset="1" stop-color="#cb6721"/></radialGradient>
+<linearGradient id="honey-neck" gradientUnits="userSpaceOnUse" x1="172" y1="88" x2="173" y2="149"><stop offset="0" stop-color="#963a0c"/><stop offset=".32" stop-color="#e3ab65"/><stop offset=".6" stop-color="#ffe2b9"/><stop offset=".92" stop-color="#eee2d2"/><stop offset="1" stop-color="#ffba64"/></linearGradient>
+<radialGradient id="honey-syrup" gradientUnits="userSpaceOnUse" cx="231" cy="286" r="156" gradientTransform="translate(231 286) rotate(-47) scale(1 0.89) translate(-231 -286)"><stop offset="0" stop-color="#ffdb00"/><stop offset=".44" stop-color="#ffad00"/><stop offset=".78" stop-color="#f98400"/><stop offset="1" stop-color="#eb6700"/></radialGradient>
+<linearGradient id="honey-sides" gradientUnits="userSpaceOnUse" x1="54" y1="208" x2="332" y2="208"><stop offset="0" stop-color="#de6f0e"/><stop offset=".056" stop-color="#ffa232" stop-opacity=".4"/><stop offset=".18" stop-color="#ffae00" stop-opacity=".18"/><stop offset=".49" stop-color="#ed5700" stop-opacity="0"/><stop offset=".79" stop-color="#ffbd00" stop-opacity=".06"/><stop offset=".94" stop-color="#ff9a20" stop-opacity=".35"/><stop offset="1" stop-color="#d97415"/></linearGradient>
+<radialGradient id="honey-surface" gradientUnits="userSpaceOnUse" cx="174" cy="184" r="139" gradientTransform="translate(174 184) rotate(0) scale(1 0.44) translate(-174 -184)"><stop offset="0" stop-color="#ffce14"/><stop offset=".7" stop-color="#ffad00"/><stop offset="1" stop-color="#ee8500"/></radialGradient>
+<linearGradient id="honey-cap" gradientUnits="userSpaceOnUse" x1="82" y1="71" x2="306" y2="71"><stop offset="0" stop-color="#db8312"/><stop offset=".1" stop-color="#ffca41"/><stop offset=".23" stop-color="#ffdf6c"/><stop offset=".52" stop-color="#eda420"/><stop offset=".81" stop-color="#b46308"/><stop offset=".96" stop-color="#e29014"/><stop offset="1" stop-color="#d27a12"/></linearGradient>
+<radialGradient id="honey-metal" gradientUnits="userSpaceOnUse" cx="152" cy="45" r="155" gradientTransform="translate(152 45) rotate(0) scale(1 0.46) translate(-152 -45)"><stop offset="0" stop-color="#f0b63f"/><stop offset=".8" stop-color="#eeb032"/><stop offset="1" stop-color="#d78713"/></radialGradient>
+<radialGradient id="honey-band" gradientUnits="userSpaceOnUse" cx="143" cy="78" r="160" gradientTransform="translate(143 78) rotate(0) scale(1 0.13) translate(-143 -78)"><stop offset="0" stop-color="#fff"/><stop offset=".37" stop-color="#ffed93"/><stop offset=".95" stop-color="#ffce42" stop-opacity=".24"/><stop offset="1" stop-color="#ffca32" stop-opacity="0"/></radialGradient>
+<radialGradient id="honey-highlight" gradientUnits="userSpaceOnUse" cx="123" cy="164" r="119" gradientTransform="translate(123 164) rotate(90) scale(1 0.59) translate(-123 -164)"><stop offset="0" stop-color="#fff" stop-opacity=".76"/><stop offset=".42" stop-color="#fff9e5" stop-opacity=".31"/><stop offset="1" stop-color="#ffdd8a" stop-opacity="0"/></radialGradient>
+<radialGradient id="honey-sun" gradientUnits="userSpaceOnUse" cx="145" cy="132" r="36" gradientTransform="translate(145 132) rotate(9) scale(1 0.29) translate(-145 -132)"><stop offset="0" stop-color="#fff" stop-opacity=".91"/><stop offset="1" stop-color="#fff" stop-opacity=".04"/></radialGradient>
+<radialGradient id="honey-reflection" gradientUnits="userSpaceOnUse" cx="275" cy="264" r="100" gradientTransform="translate(275 264) rotate(-71) scale(1 0.21) translate(-275 -264)"><stop offset="0" stop-color="#fffac7" stop-opacity=".21"/><stop offset="1" stop-color="#ffde58" stop-opacity="0"/></radialGradient>
+<radialGradient id="honey-foot" gradientUnits="userSpaceOnUse" cx="191" cy="333" r="92" gradientTransform="translate(191 333) rotate(0) scale(1 0.23) translate(-191 -333)"><stop offset="0" stop-color="#fff4bd" stop-opacity=".43"/><stop offset=".73" stop-color="#ffdaa5" stop-opacity=".26"/><stop offset="1" stop-color="#e9790e" stop-opacity="0"/></radialGradient>
+<clipPath id="honey-jar"><path d="M95 86C96 109 96 114 84 125C61 148 53 181 61 221C67 252 85 298 99 320C113 342 149 352 193 352C242 352 274 342 289 320C302 301 323 249 328 217C335 176 324 143 303 124C292 114 292 108 294 86Z" fill="#fff" /></clipPath>
+<filter id="honey-fade" color-interpolation-filters="sRGB" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5"/></filter>
+<filter id="honey-soft" color-interpolation-filters="sRGB" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4"/></filter>
+<filter id="honey-spec" color-interpolation-filters="sRGB" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="1.35"/></filter>
+<filter id="honey-soften" color-interpolation-filters="sRGB" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="1.5"/></filter>
+<filter id="honey-shadow" color-interpolation-filters="sRGB" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="3"/></filter>
+<filter id="honey-glint" color-interpolation-filters="sRGB" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="1.8"/></filter>
+</defs>
+<g clip-path="url(#honey-jar)">
+<rect width="386" height="386" fill="url(#honey-glass)" />
+<path d="M32 66H349V170Q182 142 32 170Z" fill="url(#honey-neck)" filter="url(#honey-fade)"/>
+<path d="M75 159C54 213 95 306 120 322C146 339 241 341 267 323C290 307 332 206 312 159Q183 136 75 159Z" fill="url(#honey-syrup)" filter="url(#honey-soft)"/>
+<rect width="386" height="386" fill="url(#honey-sides)" />
+<ellipse cx="193.5" cy="160" rx="118.5" ry="23.7" fill="url(#honey-surface)" />
+<path d="M183 183Q263 183 303 168" fill="none" stroke="#fff57a" stroke-width="2.7" filter="url(#honey-spec)" opacity=".56"/>
+<path d="M128 128C82 151 87 243 130 291L168 291C126 237 131 154 174 142Z" fill="url(#honey-highlight)" filter="url(#honey-soften)"/>
+<rect width="386" height="386" fill="url(#honey-sun)" />
+<rect width="386" height="386" fill="url(#honey-reflection)" />
+<rect width="386" height="386" fill="url(#honey-foot)" />
+<ellipse cx="193" cy="96" rx="114" ry="20.5" fill="#873209" opacity=".4" filter="url(#honey-shadow)"/>
+</g>
+<path d="M82 62C82 47 138 35 193.5 35C249 35 305 47 305 62V87C305 124 82 124 82 87Z" fill="url(#honey-cap)" />
+<ellipse cx="193.5" cy="57.4" rx="108.5" ry="22.4" fill="url(#honey-metal)" />
+<path d="M85 57C91 90 293 86 303 54" fill="none" stroke="url(#honey-band)" stroke-width="6" filter="url(#honey-glint)"/>
+</svg>

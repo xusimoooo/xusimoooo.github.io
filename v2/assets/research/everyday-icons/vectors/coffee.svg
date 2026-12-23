@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 386 386" role="img" aria-label="咖啡">
+<title>咖啡</title>
+<defs>
+<radialGradient id="coffee-cup" gradientUnits="userSpaceOnUse" cx="102" cy="154" r="186" gradientTransform="translate(102 154) rotate(0) scale(1 1.15) translate(-102 -154)"><stop offset="0" stop-color="#fcfcfd"/><stop offset=".38" stop-color="#f1f2f7"/><stop offset=".61" stop-color="#dddfe7"/><stop offset=".88" stop-color="#b6b9c9"/><stop offset="1" stop-color="#ced0dc"/></radialGradient>
+<radialGradient id="coffee-base" gradientUnits="userSpaceOnUse" cx="165" cy="134" r="190" gradientTransform="translate(165 134) rotate(0) scale(1 1.04) translate(-165 -134)"><stop offset=".58" stop-color="#b5b6c7" stop-opacity="0"/><stop offset=".85" stop-color="#a0a4b9" stop-opacity=".11"/><stop offset=".97" stop-color="#8e93ac" stop-opacity=".52"/><stop offset="1" stop-color="#6a6c80" stop-opacity=".64"/></radialGradient>
+<radialGradient id="coffee-shine" gradientUnits="userSpaceOnUse" cx="92" cy="188" r="86" gradientTransform="translate(92 188) rotate(81) scale(1 0.28) translate(-92 -188)"><stop offset="0" stop-color="#fff" stop-opacity=".61"/><stop offset=".7" stop-color="#fff" stop-opacity=".27"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<linearGradient id="coffee-edge" gradientUnits="userSpaceOnUse" x1="28" y1="143" x2="85" y2="139"><stop offset="0" stop-color="#9498b4" stop-opacity=".45"/><stop offset=".3" stop-color="#e1dfec" stop-opacity=".15"/><stop offset=".74" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="coffee-inner" gradientUnits="userSpaceOnUse" x1="89" y1="142" x2="242" y2="68"><stop offset="0" stop-color="#a8a9b9"/><stop offset=".45" stop-color="#d8d9e1"/><stop offset="1" stop-color="#f7f7fa"/></linearGradient>
+<linearGradient id="coffee-rim" gradientUnits="userSpaceOnUse" x1="36" y1="96" x2="286" y2="146"><stop offset="0" stop-color="#e2e3eb"/><stop offset=".35" stop-color="#fff"/><stop offset=".7" stop-color="#f3f4f8"/><stop offset="1" stop-color="#c7c8d7"/></linearGradient>
+<radialGradient id="coffee-brew" gradientUnits="userSpaceOnUse" cx="165" cy="165" r="128" gradientTransform="translate(165 165) rotate(0) scale(1 0.55) translate(-165 -165)"><stop offset="0" stop-color="#813807"/><stop offset=".61" stop-color="#a5581e"/><stop offset=".84" stop-color="#924512"/><stop offset="1" stop-color="#662600"/></radialGradient>
+<linearGradient id="coffee-ring" gradientUnits="userSpaceOnUse" x1="65" y1="136" x2="261" y2="133"><stop offset="0" stop-color="#612406"/><stop offset=".47" stop-color="#964912"/><stop offset="1" stop-color="#e4a069"/></linearGradient>
+<radialGradient id="coffee-gloss" gradientUnits="userSpaceOnUse" cx="186" cy="115" r="22" gradientTransform="translate(186 115) rotate(37) scale(1 0.53) translate(-186 -115)"><stop offset="0" stop-color="#fff" stop-opacity=".52"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<filter id="coffee-handle" color-interpolation-filters="sRGB" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4.4"/></filter>
+<filter id="coffee-line" color-interpolation-filters="sRGB" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="3.4"/></filter>
+<clipPath id="coffee-porcelain"><path d="M30 115C30 193 52 276 100 304C130 323 195 324 226 304C273 274 291 188 291 115Z" fill="#fff" /></clipPath>
+<filter id="coffee-rimLight" color-interpolation-filters="sRGB" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="1.4"/></filter>
+<clipPath id="coffee-opening"><ellipse cx="160.5" cy="115" rx="114.5" ry="38.3" fill="#fff" /></clipPath>
+<filter id="coffee-ref" color-interpolation-filters="sRGB" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="1.5"/></filter>
+<filter id="coffee-soft" color-interpolation-filters="sRGB" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="3.8"/></filter>
+</defs>
+<path d="M265 178C303 119 345 145 344 180C344 225 292 242 245 256" fill="none" stroke="#c4c6d3" stroke-width="27.4" />
+<path d="M265 178C303 119 345 145 344 180C344 225 292 242 245 256" fill="none" stroke="#ececf2" stroke-width="17" filter="url(#coffee-handle)"/>
+<path d="M265 178C303 119 345 145 344 180C344 225 292 242 245 256" fill="none" stroke="#fafaff" stroke-width="7" filter="url(#coffee-line)" transform="translate(2 -4)"/>
+<g clip-path="url(#coffee-porcelain)">
+<rect width="386" height="386" fill="url(#coffee-cup)" />
+<rect width="386" height="386" fill="url(#coffee-base)" />
+<rect width="386" height="386" fill="url(#coffee-edge)" />
+<rect width="386" height="386" fill="url(#coffee-shine)" />
+<path d="M61 121L100 125Q100 216 121 271Q70 264 61 121Z" fill="#fff" opacity=".13"/>
+</g>
+<path d="M30 115C30 88 86 67 161 67C238 67 291 89 291 115C291 142 233 163 161 163C88 163 30 141 30 115Z" fill="url(#coffee-rim)" />
+<ellipse cx="160.5" cy="116" rx="115" ry="39" fill="#fff" opacity=".62" filter="url(#coffee-rimLight)"/>
+<g clip-path="url(#coffee-opening)">
+<rect width="386" height="386" fill="url(#coffee-inner)" />
+<ellipse cx="161" cy="147" rx="111" ry="45.5" fill="url(#coffee-brew)" />
+<path d="M50 146C62 97 223 88 269 138" fill="none" stroke="url(#coffee-ring)" stroke-width="7" filter="url(#coffee-ref)" opacity=".86"/>
+<ellipse cx="190" cy="114" rx="47" ry="6" fill="#ffcb95" opacity=".15" filter="url(#coffee-soft)"/>
+</g>
+</svg>

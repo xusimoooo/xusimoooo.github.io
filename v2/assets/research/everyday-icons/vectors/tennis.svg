@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 386 386" role="img" aria-label="网球">
+<title>网球</title>
+<defs>
+<radialGradient id="tennis-lime" gradientUnits="userSpaceOnUse" cx="150" cy="123" r="209"><stop offset="0" stop-color="#fbffa8"/><stop offset=".22" stop-color="#f4fd62"/><stop offset=".56" stop-color="#e1ef07"/><stop offset=".86" stop-color="#afbf02"/><stop offset="1" stop-color="#a3b408"/></radialGradient>
+<radialGradient id="tennis-rim" gradientUnits="userSpaceOnUse" cx="193.25" cy="193.65" r="152.25"><stop offset=".73" stop-color="#ecff82" stop-opacity="0"/><stop offset=".94" stop-color="#d7f45d" stop-opacity=".22"/><stop offset="1" stop-color="#d4ed53" stop-opacity=".46"/></radialGradient>
+<radialGradient id="tennis-felt" gradientUnits="userSpaceOnUse" cx="146" cy="125" r="215"><stop offset="0" stop-color="#fffefb"/><stop offset=".48" stop-color="#efefcf"/><stop offset=".88" stop-color="#c6c268"/><stop offset="1" stop-color="#aaa440"/></radialGradient>
+<clipPath id="tennis-sphere"><ellipse cx="193.25" cy="193.65" rx="152.25" ry="152.25" fill="#fff" /></clipPath>
+<filter id="tennis-shade" color-interpolation-filters="sRGB" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="3.2"/></filter>
+<filter id="tennis-glow" color-interpolation-filters="sRGB" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2.3"/></filter>
+</defs>
+<g clip-path="url(#tennis-sphere)">
+<rect width="386" height="386" fill="url(#tennis-lime)" />
+<path d="M35 197C46 147 161 195 178 298C181 317 178 349 159 351 M234 33C199 44 246 144 310 180Q339 196 355 190" fill="none" stroke="#7e8613" stroke-width="24" filter="url(#tennis-shade)" opacity=".35"/>
+<path d="M35 197C46 147 161 195 178 298C181 317 178 349 159 351 M234 33C199 44 246 144 310 180Q339 196 355 190" fill="none" stroke="#faff9a" stroke-width="18" transform="translate(-.8 4)" opacity=".46" filter="url(#tennis-glow)"/>
+<path d="M35 197C46 147 161 195 178 298C181 317 178 349 159 351 M234 33C199 44 246 144 310 180Q339 196 355 190" fill="none" stroke="url(#tennis-felt)" stroke-width="15.4" />
+<rect width="386" height="386" fill="url(#tennis-rim)" />
+</g>
+</svg>

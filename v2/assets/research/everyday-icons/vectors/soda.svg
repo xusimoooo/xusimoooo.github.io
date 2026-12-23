@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="橙味汽水">
+<title>橙味汽水</title>
+<defs>
+  <linearGradient id="silver">
+    <stop stop-color="#89888c"/><stop offset=".11" stop-color="#dadbdd"/><stop offset=".32" stop-color="#fff"/><stop offset=".55" stop-color="#dadadc"/><stop offset=".79" stop-color="#96969a"/><stop offset=".94" stop-color="#aaa9ad"/><stop offset="1" stop-color="#e1e1e4"/>
+  </linearGradient>
+  <linearGradient id="wall" x2="0" y2="1">
+    <stop stop-color="#383840"/><stop offset=".55" stop-color="#64636a"/><stop offset=".79" stop-color="#ececef"/><stop offset="1" stop-color="#89898a"/>
+  </linearGradient>
+  <linearGradient id="orange">
+    <stop stop-color="#ff7310"/><stop offset=".05" stop-color="#ff8a00"/><stop offset=".16" stop-color="#ffa61b"/><stop offset=".255" stop-color="#ffb237"/><stop offset=".4" stop-color="#ff9904"/><stop offset=".64" stop-color="#ff7d00"/><stop offset=".83" stop-color="#ee5800"/><stop offset=".91" stop-color="#e65300"/><stop offset=".982" stop-color="#f97b21"/><stop offset="1" stop-color="#e86a1d"/>
+  </linearGradient>
+  <linearGradient id="finish" x2="0" y2="1">
+    <stop stop-color="#b02b00"/><stop offset=".11" stop-color="#ff6d00" stop-opacity=".1"/><stop offset=".3" stop-color="#fb9700" stop-opacity="0"/><stop offset=".8" stop-color="#fd9805" stop-opacity="0"/><stop offset=".976" stop-color="#ff8a03" stop-opacity=".13"/><stop offset="1" stop-color="#d73f00" stop-opacity=".55"/>
+  </linearGradient>
+  <linearGradient id="shoulder">
+    <stop stop-color="#ff8c00" stop-opacity="0"/><stop offset=".17" stop-color="#fff3cc" stop-opacity=".21"/><stop offset=".26" stop-color="#fff0cc" stop-opacity=".67"/><stop offset=".4" stop-color="#ffefa5" stop-opacity=".3"/><stop offset=".97" stop-color="#ff7b00" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="shine"><stop stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="peel" x1="0" y1=".4" x2="1" y2=".58">
+    <stop stop-color="#ffde82"/><stop offset=".16" stop-color="#fff5bc"/><stop offset=".73" stop-color="#ffcf65"/><stop offset="1" stop-color="#ffac46"/>
+  </linearGradient>
+  <linearGradient id="well">
+    <stop stop-color="#707077"/><stop offset=".4" stop-color="#afafb4"/><stop offset=".72" stop-color="#e7e7e9"/><stop offset="1" stop-color="#9b9b9f"/>
+  </linearGradient>
+  <linearGradient id="lid" x1="0" y1=".25" x2="1" y2=".55">
+    <stop stop-color="#bababf"/><stop offset=".32" stop-color="#e5e5e7"/><stop offset=".67" stop-color="#dedee0"/><stop offset="1" stop-color="#babbbf"/>
+  </linearGradient>
+  <linearGradient id="rolled" x2=".92" y2=".18">
+    <stop stop-color="#a6a6ad"/><stop offset=".27" stop-color="#fdfdff"/><stop offset=".49" stop-color="#d8d8db"/><stop offset=".66" stop-color="#fff"/><stop offset="1" stop-color="#c7c7cc"/>
+  </linearGradient>
+  <filter id="shadow" x="-25%" y="-65%" width="150%" height="230%"><feGaussianBlur stdDeviation="2.7"/></filter>
+  <path id="shell" d="M151 88C146 102 129 120 129 136V400C129 436 191 450 256 450S383 436 383 400V136C383 120 366 102 361 88Z"/>
+  <path id="slice" d="M258.5 223Q258.5 218 265 218.8A67 67 0 0 1 294.9 230.5Q299.5 234 295 238.5L264 273Q258.5 277 258.5 270Z"/>
+  <mask id="pulp" maskUnits="userSpaceOnUse" x="175" y="203" width="162" height="164">
+    <circle cx="256" cy="285" r="77" fill="white"/>
+    <g fill="black">
+      <use href="#slice"/><use href="#slice" transform="rotate(45 256 285)"/>
+      <use href="#slice" transform="rotate(90 256 285)"/><use href="#slice" transform="rotate(135 256 285)"/>
+      <use href="#slice" transform="rotate(180 256 285)"/><use href="#slice" transform="rotate(225 256 285)"/>
+      <use href="#slice" transform="rotate(270 256 285)"/><use href="#slice" transform="rotate(315 256 285)"/>
+    </g>
+  </mask>
+</defs>
+<g id="base">
+  <path d="M134 417Q148 433 156 446C181 483 330 484 355 446L378 417Z" fill="url(#silver)"/>
+  <path d="M134 417Q148 433 156 446C181 483 330 484 355 446L378 417Z" fill="url(#wall)" opacity=".68"/>
+  <path d="M157 446C190 474 326 476 355 446" stroke="#646469" stroke-width="2" opacity=".45" fill="none"/>
+</g>
+<g id="body">
+  <use href="#shell" fill="url(#orange)"/><use href="#shell" fill="url(#finish)"/>
+  <path d="M151 89L130 132C165 180 338 176 382 132L361 89Z" fill="url(#shoulder)"/>
+  <ellipse cx="201" cy="159" rx="60" ry="6" transform="rotate(7 201 159)" fill="url(#shine)"/>
+  <path d="M154 92C175 124 337 123 359 92" fill="none" stroke="#ac2d00" stroke-width="9" filter="url(#shadow)" opacity=".65"/>
+  <ellipse cx="173" cy="232" rx="63" ry="152" fill="url(#shine)" opacity=".16"/>
+  <path d="M141 422C176 459 337 461 372 422" stroke="#ffb84c" opacity=".62" stroke-width="2" fill="none"/>
+</g>
+<g id="orange-slice">
+  <circle cx="256" cy="285" r="87" fill="#ffb414" fill-opacity=".28" stroke="#bb3c00" stroke-opacity=".29" stroke-width="5"/>
+  <circle cx="256" cy="285" r="77" fill="url(#peel)" mask="url(#pulp)"/>
+</g>
+<g id="aluminium-lid">
+  <path d="M148 74V83C148 126 364 126 364 83V74Z" fill="url(#silver)" stroke="#89898c" stroke-width="1"/>
+  <ellipse cx="256" cy="74" rx="108" ry="34" fill="url(#rolled)" stroke="#bcbcc0"/>
+  <ellipse cx="256" cy="74" rx="101" ry="30" fill="url(#well)" stroke="#ededf1" stroke-width="1.4"/>
+  <path d="M165 87C186 52 323 52 347 87C313 110 196 110 165 87Z" fill="url(#lid)" stroke="#adaeb2"/>
+  <ellipse cx="219" cy="78" rx="43" ry="13" fill="url(#shine)" opacity=".55"/>
+  <g id="tab">
+    <path d="M222 81C222 73 242 69 262 61C295 49 333 70 294 82L266 93C250 99 221 95 222 81Z" fill="#575760" opacity=".62" filter="url(#shadow)" transform="translate(2 3)"/>
+    <path d="M221 78C220 72 236 68 261 59C289 49 334 67 295 80L266 93C248 100 218 95 221 78Z" fill="url(#well)" stroke="#8e8e95" stroke-width="1.4"/>
+    <path d="M221 78C221 72 239 66 260 59C291 48 331 67 295 78L265 89C247 96 219 90 221 78Z" fill="url(#rolled)" stroke="#a4a4ac"/>
+    <path d="M255 66C269 56 300 60 298 69Q298 73 287 74Q274 67 255 66Z" fill="url(#wall)" stroke="#b7b7bd"/>
+    <ellipse cx="253" cy="79" rx="19" ry="7.2" fill="url(#wall)" stroke="#fff"/>
+    <ellipse cx="253" cy="80.5" rx="16.8" ry="4.8" fill="url(#lid)"/>
+  </g>
+</g>
+</svg>

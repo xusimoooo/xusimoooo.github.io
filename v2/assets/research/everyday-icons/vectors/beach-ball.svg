@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 386 386" role="img" aria-label="沙滩球">
+<title>沙滩球</title>
+<defs>
+<radialGradient id="beach-ball-white" gradientUnits="userSpaceOnUse" cx="158" cy="130" r="190"><stop offset="0" stop-color="#fff"/><stop offset=".4" stop-color="#faf9f6"/><stop offset=".68" stop-color="#e8e6e8"/><stop offset=".89" stop-color="#c5c3ce"/><stop offset="1" stop-color="#b5b5c2"/></radialGradient>
+<radialGradient id="beach-ball-red" gradientUnits="userSpaceOnUse" cx="145" cy="116" r="144"><stop offset="0" stop-color="#ff817a"/><stop offset=".43" stop-color="#ff5f58"/><stop offset=".8" stop-color="#ff3e3e"/><stop offset="1" stop-color="#d32029"/></radialGradient>
+<radialGradient id="beach-ball-gold" gradientUnits="userSpaceOnUse" cx="176" cy="113" r="209"><stop offset="0" stop-color="#ffef7a"/><stop offset=".36" stop-color="#ffe33d"/><stop offset=".69" stop-color="#ffcf0e"/><stop offset=".95" stop-color="#d69200"/><stop offset="1" stop-color="#ca8000"/></radialGradient>
+<radialGradient id="beach-ball-blue" gradientUnits="userSpaceOnUse" cx="225" cy="116" r="115"><stop offset="0" stop-color="#34cdfc"/><stop offset=".59" stop-color="#1593eb"/><stop offset=".92" stop-color="#226abc"/><stop offset="1" stop-color="#1f5ba8"/></radialGradient>
+<radialGradient id="beach-ball-bounce" gradientUnits="userSpaceOnUse" cx="193.5" cy="193.1" r="153.4"><stop offset=".75" stop-color="#d2d7ea" stop-opacity="0"/><stop offset=".91" stop-color="#e4deeb" stop-opacity=".1"/><stop offset="1" stop-color="#fff4f7" stop-opacity=".28"/></radialGradient>
+<radialGradient id="beach-ball-hot" gradientUnits="userSpaceOnUse" cx="137" cy="124" r="61" gradientTransform="translate(137 124) rotate(-37) scale(1 0.95) translate(-137 -124)"><stop offset="0" stop-color="#fff" stop-opacity=".46"/><stop offset=".54" stop-color="#fff" stop-opacity=".15"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<radialGradient id="beach-ball-plug" gradientUnits="userSpaceOnUse" cx="213" cy="102" r="63"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#fcfcf9"/><stop offset=".79" stop-color="#f1f1f1"/><stop offset=".98" stop-color="#ced0dd"/></radialGradient>
+<clipPath id="beach-ball-ball"><ellipse cx="193.5" cy="193.1" rx="153.4" ry="153.4" fill="#fff" /></clipPath>
+<filter id="beach-ball-edge" color-interpolation-filters="sRGB" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="1.65"/></filter>
+<filter id="beach-ball-shade" color-interpolation-filters="sRGB" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<g clip-path="url(#beach-ball-ball)">
+<rect width="386" height="386" fill="url(#beach-ball-white)" />
+<path d="M78 94Q150 43 238 119Q244 40 220 25L83 32Z" fill="url(#beach-ball-gold)" />
+<path d="M47 258C50 202 143 131 235 114L238 106C185 67 131 56 88 80L4 153Z" fill="url(#beach-ball-red)" />
+<path d="M235 113C220 214 185 336 151 346L220 394L340 295Q329 184 235 113Z" fill="url(#beach-ball-gold)" />
+<path d="M235 113C274 99 306 96 333 120L388 203L316 284C343 222 274 133 235 113Z" fill="url(#beach-ball-blue)" />
+<path d="M48 258C50 202 143 131 235 114M235 113C220 214 185 336 151 346M316 284C343 222 274 133 235 113M88 80C131 56 185 67 238 106M238 105Q244 40 220 25" fill="none" stroke="#9e3730" stroke-width="3.5" filter="url(#beach-ball-edge)" opacity=".25"/>
+<rect width="386" height="386" fill="url(#beach-ball-bounce)" />
+<rect width="386" height="386" fill="url(#beach-ball-hot)" />
+<ellipse cx="235" cy="116" rx="35" ry="30" fill="#40202c" transform="rotate(26 235 116)" filter="url(#beach-ball-shade)" opacity=".25"/>
+<ellipse cx="235" cy="112.5" rx="35.6" ry="29.8" fill="url(#beach-ball-plug)" transform="rotate(26 235 112.5)"/>
+</g>
+</svg>

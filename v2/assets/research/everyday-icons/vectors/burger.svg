@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="汉堡">
+<title>汉堡</title>
+<defs>
+  <radialGradient id="bottom" cx=".32" cy=".37" r=".69" gradientTransform="matrix(1 0 0 1.11 0 -.04)">
+    <stop stop-color="#fff4bb"/><stop offset=".38" stop-color="#ffbf4d"/><stop offset=".78" stop-color="#f9961b"/><stop offset="1" stop-color="#c36219"/>
+  </radialGradient>
+  <linearGradient id="bottom-shade" x2="0" y2="1">
+    <stop stop-color="#aa4006"/><stop offset=".34" stop-color="#e8750d" stop-opacity="0"/><stop offset=".8" stop-color="#b54403" stop-opacity="0"/><stop offset="1" stop-color="#993909" stop-opacity=".45"/>
+  </linearGradient>
+  <radialGradient id="meat" cx=".29" cy=".51" r=".67">
+    <stop stop-color="#c47648"/><stop offset=".32" stop-color="#a0512a"/><stop offset=".87" stop-color="#692b15"/><stop offset="1" stop-color="#51200f"/>
+  </radialGradient>
+  <radialGradient id="glaze"><stop stop-color="#fff0c8" stop-opacity=".64"/><stop offset="1" stop-color="#ffcb8b" stop-opacity="0"/></radialGradient>
+  <linearGradient id="cheese" x2="0" y2="1">
+    <stop stop-color="#df7300"/><stop offset=".46" stop-color="#ffbd00"/><stop offset=".71" stop-color="#fff246"/><stop offset=".91" stop-color="#ffdc08"/><stop offset="1" stop-color="#f88d00"/>
+  </linearGradient>
+  <linearGradient id="rim" x2=".95" y2=".25">
+    <stop stop-color="#ffbf27"/><stop offset=".34" stop-color="#fff8b6"/><stop offset=".61" stop-color="#ffe874"/><stop offset="1" stop-color="#ffc022"/>
+  </linearGradient>
+  <radialGradient id="tomato" cx=".46" cy=".79" r=".59">
+    <stop stop-color="#ff5524"/><stop offset=".68" stop-color="#e62811"/><stop offset="1" stop-color="#aa0f09"/>
+  </radialGradient>
+  <linearGradient id="lettuce" x2="0" y2="1">
+    <stop stop-color="#7abc16"/><stop offset=".42" stop-color="#346006"/><stop offset=".72" stop-color="#82ba06"/><stop offset="1" stop-color="#c6e956"/>
+  </linearGradient>
+  <radialGradient id="leaf-light"><stop stop-color="#e9ff77"/><stop offset="1" stop-color="#a0dd13" stop-opacity="0"/></radialGradient>
+  <radialGradient id="crown" cx=".32" cy=".47" r=".72">
+    <stop stop-color="#ffda7c"/><stop offset=".46" stop-color="#ffaf2d"/><stop offset=".78" stop-color="#f8930b"/><stop offset=".97" stop-color="#d06a0d"/><stop offset="1" stop-color="#ce721e"/>
+  </radialGradient>
+  <radialGradient id="gold" cx=".25" cy=".88" r=".83">
+    <stop stop-color="#ffe59c"/><stop offset=".45" stop-color="#ffca56" stop-opacity=".48"/><stop offset="1" stop-color="#ffac43" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="toast" x2="0" y2="1">
+    <stop stop-color="#ef7400" stop-opacity=".36"/><stop offset=".18" stop-color="#ef7400" stop-opacity="0"/><stop offset=".78" stop-color="#ffd37d" stop-opacity="0"/><stop offset=".9" stop-color="#ffdfa4" stop-opacity=".25"/><stop offset="1" stop-color="#bf4700" stop-opacity=".73"/>
+  </linearGradient>
+  <filter id="contact" x="-15%" y="-60%" width="130%" height="220%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="5"/></filter>
+  <path id="base" d="M58 352C61 327 97 318 139 319H391C434 319 454 335 453 364C452 430 378 454 255 454C132 454 49 428 58 352Z"/>
+  <path id="bun" d="M56 189C56 116 137 58 253 58C364 58 454 111 454 182C454 211 443 216 418 224C377 237 319 243 252 243C184 243 110 235 76 220Q56 212 56 189Z"/>
+</defs>
+<g id="bottom-bun">
+  <use href="#base" fill="url(#bottom)"/><use href="#base" fill="url(#bottom-shade)"/>
+  <ellipse cx="167" cy="389" rx="100" ry="23" fill="url(#glaze)" transform="rotate(9 167 389)"/>
+  <path d="M66 351C102 402 398 407 449 351L432 329L85 331Z" filter="url(#contact)" fill="#883005" opacity=".75"/>
+</g>
+<g id="patty">
+  <path d="M60 308C60 284 89 275 126 277L421 271Q455 280 451 317C447 361 380 383 256 383C130 383 52 359 60 308Z" fill="url(#meat)"/>
+  <path fill="none" stroke="#5b230f" stroke-width="8" opacity=".24" stroke-linecap="round" filter="url(#contact)" d="M81 335Q130 377 254 376Q381 377 430 339"/>
+  <g fill="url(#glaze)" opacity=".67" transform="rotate(12 178 335)">
+    <ellipse cx="132" cy="333" rx="35" ry="10"/><ellipse cx="174" cy="334" rx="29" ry="15"/><ellipse cx="208" cy="326" rx="25" ry="10"/>
+  </g>
+  <path d="M67 304C103 290 207 315 238 331S291 373 309 361C350 333 374 292 445 297" fill="none" stroke="#461106" stroke-width="10" filter="url(#contact)" opacity=".66"/>
+</g>
+<g id="cheddar">
+  <path d="M44 289Q53 267 81 249L426 244Q451 258 466 288C472 301 466 310 455 305C442 299 431 295 399 304C355 316 336 344 315 360Q301 372 287 361C247 326 198 316 149 308C106 301 79 294 56 306Q38 315 44 289Z" fill="url(#cheese)"/>
+  <path d="M50 302C82 277 167 306 194 311C237 318 267 340 288 358C246 327 209 320 153 310C110 302 78 292 50 302Z" fill="url(#rim)"/>
+  <path d="M81 262C110 304 380 309 431 266" fill="none" stroke="#bb4700" stroke-width="12" opacity=".64" filter="url(#contact)"/>
+</g>
+<g id="tomatoes" fill="url(#tomato)">
+  <path d="M74 246C68 281 111 296 182 296C249 296 302 288 302 245Z"/>
+  <path d="M197 252C209 313 454 313 436 247Z"/>
+</g>
+<g id="lettuce-leaf">
+  <path d="M74 202C30 222 30 265 66 255C83 250 98 246 108 262C127 293 164 260 187 262C221 263 223 293 261 285C291 280 299 251 340 267C370 279 392 287 406 260C415 241 437 261 455 256C488 248 462 213 436 206Z" fill="url(#lettuce)"/>
+  <ellipse cx="73" cy="238" rx="34" ry="17" fill="url(#leaf-light)" opacity=".78"/>
+  <ellipse cx="130" cy="260" rx="28" ry="13" fill="url(#leaf-light)" opacity=".65"/>
+  <path d="M49 250C67 260 91 232 108 259C127 290 159 257 186 259C218 260 224 290 261 282C291 277 299 248 340 264C368 275 391 284 405 258" stroke="#e5ff79" opacity=".45" stroke-width="2.7" fill="none"/>
+  <path d="M70 208C101 252 394 265 441 208" stroke="#2b4700" stroke-width="16" filter="url(#contact)" opacity=".84" fill="none"/>
+</g>
+<g id="top-bun">
+  <use href="#bun" fill="url(#crown)"/><use href="#bun" fill="url(#gold)"/><use href="#bun" fill="url(#toast)"/>
+  <ellipse cx="172" cy="146" rx="76" ry="42" fill="url(#glaze)" transform="rotate(-17 172 146)"/>
+  <ellipse cx="171" cy="146" rx="20" ry="11" fill="url(#glaze)" opacity=".55"/>
+</g>
+</svg>

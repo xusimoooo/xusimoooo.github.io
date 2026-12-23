@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 386 386" role="img" aria-label="篮球">
+<title>篮球</title>
+<defs>
+<radialGradient id="basketball-orange" gradientUnits="userSpaceOnUse" cx="148" cy="123" r="212"><stop offset="0" stop-color="#ffc575"/><stop offset=".23" stop-color="#ffac4c"/><stop offset=".49" stop-color="#ff7618"/><stop offset=".68" stop-color="#f45703"/><stop offset=".9" stop-color="#cf3802"/><stop offset="1" stop-color="#bc2d03"/></radialGradient>
+<radialGradient id="basketball-rim" gradientUnits="userSpaceOnUse" cx="193.6" cy="193.3" r="153.65"><stop offset=".77" stop-color="#f59378" stop-opacity="0"/><stop offset=".91" stop-color="#fa8e70" stop-opacity="0.09"/><stop offset="1" stop-color="#ffa589" stop-opacity="0.37"/></radialGradient>
+<radialGradient id="basketball-seam" gradientUnits="userSpaceOnUse" cx="133" cy="120" r="208"><stop offset="0" stop-color="#c96b39"/><stop offset=".45" stop-color="#ae4c24"/><stop offset=".79" stop-color="#742008"/><stop offset="1" stop-color="#67170b"/></radialGradient>
+<clipPath id="basketball-sphere"><ellipse cx="193.6" cy="193.3" rx="153.65" ry="153.65" fill="#fff" /></clipPath>
+</defs>
+<g clip-path="url(#basketball-sphere)">
+<rect width="386" height="386" fill="url(#basketball-orange)" />
+<path d="M72 73L316 321 M92 317C26 221 176 42 307 83 M201 32C150 52 142 104 203 132C247 152 331 144 351 212 M30 192C47 145 102 139 129 199C148 239 142 297 172 331Q186 349 208 353" fill="none" stroke="#ffeead" stroke-width="10.4" opacity=".16" transform="translate(0 .9)"/>
+<path d="M72 73L316 321 M92 317C26 221 176 42 307 83 M201 32C150 52 142 104 203 132C247 152 331 144 351 212 M30 192C47 145 102 139 129 199C148 239 142 297 172 331Q186 349 208 353" fill="none" stroke="url(#basketball-seam)" stroke-width="8.15" />
+<path d="M72 73L316 321 M92 317C26 221 176 42 307 83 M201 32C150 52 142 104 203 132C247 152 331 144 351 212 M30 192C47 145 102 139 129 199C148 239 142 297 172 331Q186 349 208 353" fill="none" stroke="#5c1509" stroke-width="1.25" opacity=".17" transform="translate(.3 -2.8)"/>
+<rect width="386" height="386" fill="url(#basketball-rim)" />
+</g>
+</svg>

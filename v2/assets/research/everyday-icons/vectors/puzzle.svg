@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="拼图">
+<title>拼图</title>
+<defs>
+<path id="tile" d="M62 146C52 144 45 151 46 162L54 232C56 253 47 266 66 275C82 283 94 267 114 267C145 266 166 292 164 321C163 354 135 374 106 368C87 364 76 352 61 360C44 369 48 387 45 407L42 436Q40 454 59 456Q106 464 152 464C179 465 190 450 181 427C175 412 170 405 171 390C171 361 196 338 227 338C258 338 284 361 284 390C284 410 269 422 270 439Q271 466 302 464Q350 463 393 455Q409 452 407 434L399 376C396 354 408 345 425 352C437 357 446 363 461 361C490 357 506 334 506 307C506 278 484 253 454 253C438 253 428 265 413 265Q391 266 396 236L405 169Q407 146 386 147L301 154C282 155 274 142 282 125C288 114 293 105 293 92C293 63 269 40 235 40C202 40 178 64 178 94C178 111 191 124 191 138Q191 156 164 154Z"/>
+<clipPath id="surface"><use href="#tile"/></clipPath>
+<linearGradient id="green" x1=".27" y1="0" x2=".68" y2="1"><stop stop-color="#a2ec59"/><stop offset=".5" stop-color="#78d539"/><stop offset="1" stop-color="#4bb624"/></linearGradient>
+<radialGradient id="sky" cx=".22" cy=".22" r=".72"><stop stop-color="#ddff9d" stop-opacity=".43"/><stop offset="1" stop-color="#b2f547" stop-opacity="0"/></radialGradient>
+<filter id="soft" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="deep" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<g transform="translate(-1.5 22) scale(.94)">
+<use href="#tile" fill="#338a26"/>
+<g clip-path="url(#surface)">
+<use href="#tile" fill="url(#green)" transform="translate(-8 -11)" filter="url(#deep)"/>
+<use href="#tile" fill="url(#sky)"/>
+<path d="M62 253L69 173L158 175Q232 176 204 116Q177 57 253 57M73 424L73 382M410 287Q461 252 478 300" fill="none" stroke="#f3ffbd" stroke-width="20" opacity=".58" filter="url(#soft)" stroke-linecap="round"/>
+</g></g></svg>

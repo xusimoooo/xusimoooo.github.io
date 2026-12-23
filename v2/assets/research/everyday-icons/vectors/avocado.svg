@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 386 386" role="img" aria-label="牛油果">
+<title>牛油果</title>
+<defs>
+<radialGradient id="avocado-skin" gradientUnits="userSpaceOnUse" cx="167" cy="164" r="223"><stop offset="0" stop-color="#bad045"/><stop offset=".54" stop-color="#57771e"/><stop offset=".74" stop-color="#244606"/><stop offset=".91" stop-color="#426220"/><stop offset="1" stop-color="#314518"/></radialGradient>
+<radialGradient id="avocado-peel" gradientUnits="userSpaceOnUse" cx="171" cy="166" r="161" gradientTransform="translate(171 166) rotate(128) scale(1 0.8) translate(-171 -166)"><stop offset="0" stop-color="#dcf571"/><stop offset=".58" stop-color="#bad34b"/><stop offset=".86" stop-color="#95bf37"/><stop offset="1" stop-color="#567f0e"/></radialGradient>
+<radialGradient id="avocado-flesh" gradientUnits="userSpaceOnUse" cx="184" cy="184" r="159" gradientTransform="translate(184 184) rotate(128) scale(1 0.59) translate(-184 -184)"><stop offset="0" stop-color="#fffab1"/><stop offset=".63" stop-color="#fff99b"/><stop offset=".82" stop-color="#f9ef87"/><stop offset="1" stop-color="#cbdd52"/></radialGradient>
+<radialGradient id="avocado-stone" gradientUnits="userSpaceOnUse" cx="164" cy="173" r="86" gradientTransform="translate(164 173) rotate(47) scale(1 1.2) translate(-164 -173)"><stop offset="0" stop-color="#e48a3f"/><stop offset=".53" stop-color="#bd5f14"/><stop offset=".88" stop-color="#7f3307"/><stop offset="1" stop-color="#5c2207"/></radialGradient>
+<radialGradient id="avocado-glint" gradientUnits="userSpaceOnUse" cx="159" cy="177" r="33" gradientTransform="translate(159 177) rotate(-47) scale(1 0.66) translate(-159 -177)"><stop offset="0" stop-color="#fff8c9" stop-opacity=".66"/><stop offset=".51" stop-color="#ffdeae" stop-opacity=".26"/><stop offset="1" stop-color="#ffe1aa" stop-opacity="0"/></radialGradient>
+<filter id="avocado-seat" color-interpolation-filters="sRGB" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<path d="M68 299C25 235 59 157 128 116C209 68 232 20 288 34C338 47 347 95 334 149C318 214 323 265 281 312C234 364 121 382 68 299Z" fill="url(#avocado-skin)" />
+<path d="M68 293C28 233 59 157 128 115C210 66 232 20 287 34C327 45 336 86 317 135C288 209 299 246 242 295C193 337 109 351 68 293Z" fill="url(#avocado-peel)" />
+<path d="M77 284C46 230 72 162 138 123C209 81 232 35 282 48C315 56 323 89 302 139C275 205 282 239 232 283C181 328 107 329 77 284Z" fill="url(#avocado-flesh)" />
+<path d="M116 240C93 189 155 132 204 142C248 151 240 221 202 251C172 275 131 272 116 240Z" fill="#b46c03" transform="translate(3 5)" opacity=".64" filter="url(#avocado-seat)"/>
+<path d="M116 240C93 189 155 132 204 142C248 151 240 221 202 251C172 275 131 272 116 240Z" fill="url(#avocado-stone)" />
+<path d="M116 240C93 189 155 132 204 142C248 151 240 221 202 251C172 275 131 272 116 240Z" fill="url(#avocado-glint)" />
+</svg>

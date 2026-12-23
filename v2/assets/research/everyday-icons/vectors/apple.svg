@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="苹果">
+<title>苹果</title>
+<defs>
+  <path id="apple-fruit" d="M256 139C277 139 295 134.5 321 134.5C398 134.5 444 193 444 270C444 339 414 402 370 442C350 461 330 468 306 468C286 468 273 461 256 461C239 461 227 468 207 468C181 468 160 459 141 440C98 398 70 338 70 271C70 195 115 134.5 192 134.5C215 134.5 234 139 256 139Z"/>
+  <clipPath id="apple-body"><use href="#apple-fruit"/></clipPath>
+  <radialGradient id="apple-red" gradientUnits="userSpaceOnUse" cx="177" cy="218" r="289" gradientTransform="translate(0 22) scale(1 .9)">
+    <stop stop-color="#ff5741"/><stop offset=".32" stop-color="#ff3121"/><stop offset=".57" stop-color="#f41813"/><stop offset=".82" stop-color="#cd0e0e"/><stop offset="1" stop-color="#a4040a"/>
+  </radialGradient>
+  <radialGradient id="apple-bounce" gradientUnits="userSpaceOnUse" cx="256" cy="290" r="200" gradientTransform="translate(0 28.3) scale(1 .9)">
+    <stop offset=".78" stop-color="#fb4964" stop-opacity="0"/><stop offset=".91" stop-color="#ea456b" stop-opacity=".32"/><stop offset="1" stop-color="#fa638f" stop-opacity=".49"/>
+  </radialGradient>
+  <radialGradient id="apple-soft-light" fx=".345" fy=".39">
+    <stop stop-color="#ffd9e4" stop-opacity=".76"/><stop offset=".33" stop-color="#ff9c92" stop-opacity=".84"/><stop offset=".7" stop-color="#ff7b6c" stop-opacity=".27"/><stop offset="1" stop-color="#ff6659" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="apple-pit" cx=".52" cy=".92" r=".68">
+    <stop stop-color="#890104"/><stop offset=".51" stop-color="#bf0509"/><stop offset=".83" stop-color="#d41017"/><stop offset="1" stop-color="#eb2631"/>
+  </radialGradient>
+  <linearGradient id="apple-wood" gradientUnits="userSpaceOnUse" x1="219" y1="137" x2="241" y2="127" gradientTransform="translate(17 0)">
+    <stop stop-color="#632805"/><stop offset=".28" stop-color="#a55b25"/><stop offset=".7" stop-color="#8d420e"/><stop offset="1" stop-color="#6a2a07"/>
+  </linearGradient>
+  <radialGradient id="apple-cut" cx=".31" cy=".43" r=".65"><stop stop-color="#ffc899"/><stop offset=".64" stop-color="#c87e43"/><stop offset="1" stop-color="#8c481a"/></radialGradient>
+  <linearGradient id="apple-green" x1="0" y1="1" x2=".75" y2="0">
+    <stop stop-color="#418803"/><stop offset=".35" stop-color="#62af02"/><stop offset=".77" stop-color="#80ce0d"/><stop offset="1" stop-color="#98db22"/>
+  </linearGradient>
+  <radialGradient id="apple-blade" cx=".5" cy=".42" r=".65">
+    <stop stop-color="#8ee016"/><stop offset=".53" stop-color="#71c508"/><stop offset="1" stop-color="#428508"/>
+  </radialGradient>
+  <linearGradient id="apple-rib" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#226600" stop-opacity=".75"/><stop offset="1" stop-color="#62b700" stop-opacity="0"/></linearGradient>
+  <filter id="apple-a" x="-.4" y="-.6" width="1.8" height="2.2" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="10"/></filter>
+  <filter id="apple-b" x="-.4" y="-.6" width="1.8" height="2.2" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="3.4"/></filter>
+  <filter id="apple-c" x="-.4" y="-.4" width="1.8" height="1.8" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.6"/></filter>
+  <path id="apple-leaf" d="M259 143C260 85 289 46 361 46C365 46 366 47 366 51C362 113 326 145 259 143Z"/>
+  <clipPath id="apple-leaf-mask"><use href="#apple-leaf"/></clipPath>
+</defs>
+<g clip-path="url(#apple-body)">
+  <rect x="60" y="120" width="400" height="360" fill="url(#apple-red)"/>
+  <use href="#apple-fruit" fill="url(#apple-bounce)"/>
+  <path d="M80 180Q170 65 367 130L414 184Q350 144 307 174Q262 199 199 165Q136 136 80 210Z" fill="#ff4555" opacity=".59" filter="url(#apple-a)"/>
+  <ellipse cx="193" cy="232" rx="124" ry="88" transform="rotate(9 193 232)" fill="url(#apple-soft-light)"/>
+  <ellipse cx="151" cy="205" rx="38" ry="23" transform="rotate(-48 151 205)" fill="url(#apple-soft-light)" opacity=".18"/>
+  <path d="M199 147C229 179 281 182 324 148C304 186 228 201 199 147Z" fill="#ff8878" filter="url(#apple-b)" opacity=".76"/>
+  <path d="M194 145Q251 158 327 143C309 179 229 189 194 145Z" fill="url(#apple-pit)" filter="url(#apple-b)"/>
+  <path d="M218 162Q258 187 303 161Q264 191 218 162Z" fill="#ff7963" opacity=".8" filter="url(#apple-c)"/>
+</g>
+<g clip-path="url(#apple-leaf-mask)">
+  <use href="#apple-leaf" fill="url(#apple-green)"/>
+  <path d="M256 151C280 115 311 79 366 46L377 139Z" fill="url(#apple-blade)"/>
+  <path d="M258 142Q298 74 367 46Q300 85 258 149Z" fill="url(#apple-rib)" filter="url(#apple-c)"/>
+  <path d="M263 115Q287 39 365 49Q293 60 263 115Z" fill="#daff70" opacity=".46" filter="url(#apple-b)"/>
+</g>
+<path d="M207 88Q204 85 209 79C215 71 225 66 230 72C252 98 264 138 265 173Q258 175 250 174C246 140 235 112 207 88Z" fill="url(#apple-wood)"/>
+<path d="M209 87C206 83 221 69 227 72C232 77 212 91 209 87Z" fill="url(#apple-cut)"/>
+<path d="M215 89C239 107 251 146 254 170Q245 115 219 86Z" fill="#ffa573" opacity=".56" filter="url(#apple-c)"/>
+<path d="M241 168 Q252 172 275 169 Q260 179 241 168Z" fill="#a00506" opacity=".63" filter="url(#apple-c)"/></svg>

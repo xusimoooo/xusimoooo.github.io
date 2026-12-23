@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="黄油羊角包">
+  <title>黄油羊角包</title>
+  <defs>
+    <filter id="soft" x="-45%" y="-45%" width="190%" height="190%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="0.8"/></filter>
+    <filter id="edge" x="-45%" y="-45%" width="190%" height="190%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.6"/></filter>
+    <filter id="cast" x="-45%" y="-45%" width="190%" height="190%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4.5"/></filter>
+    <filter id="fog" x="-45%" y="-45%" width="190%" height="190%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="7.5"/></filter>
+    <radialGradient id="r3" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(434 187) rotate(22) scale(66 69)">
+      <stop offset="0%" stop-color="#ffcb3e"/>
+      <stop offset="35%" stop-color="#ffb01d"/>
+      <stop offset="71%" stop-color="#ff9011"/>
+      <stop offset="100%" stop-color="#e66603"/>
+    </radialGradient>
+    <clipPath id="doughr3Clip"><path d="M365 209L417 132Q469 154 470 207C470 251 425 244 372 222Z"/></clipPath>
+    <radialGradient id="r2" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(385 138) rotate(24) scale(67 112)">
+      <stop offset="0%" stop-color="#ffdb58"/>
+      <stop offset="24%" stop-color="#ffcb33"/>
+      <stop offset="56%" stop-color="#ffad11"/>
+      <stop offset="85%" stop-color="#ff8707"/>
+      <stop offset="100%" stop-color="#ed6600"/>
+    </radialGradient>
+    <clipPath id="doughr2Clip"><path d="M317 85C364 75 447 106 431 149C417 186 403 188 389 218C382 233 357 236 317 230Z"/></clipPath>
+    <radialGradient id="r1" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(290 119) rotate(-16) scale(79 158)">
+      <stop offset="0%" stop-color="#ffdb58"/>
+      <stop offset="24%" stop-color="#ffcb33"/>
+      <stop offset="56%" stop-color="#ffad11"/>
+      <stop offset="85%" stop-color="#ff8707"/>
+      <stop offset="100%" stop-color="#ed6600"/>
+    </radialGradient>
+    <clipPath id="doughr1Clip"><path d="M199 87C260 53 332 49 345 87C365 143 365 224 328 244C304 257 269 262 244 264Z"/></clipPath>
+    <radialGradient id="middle" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(192 137) rotate(-28) scale(146 158)">
+      <stop offset="0%" stop-color="#ffdb58"/>
+      <stop offset="24%" stop-color="#ffcb33"/>
+      <stop offset="56%" stop-color="#ffad11"/>
+      <stop offset="85%" stop-color="#ff8707"/>
+      <stop offset="100%" stop-color="#ed6600"/>
+    </radialGradient>
+    <clipPath id="doughmiddleClip"><path d="M77 199C53 167 117 77 197 66C225 62 236 70 254 94C281 130 311 205 305 244C302 266 268 294 235 299Z"/></clipPath>
+    <radialGradient id="l3" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(154 407) rotate(28) scale(60 58)">
+      <stop offset="0%" stop-color="#ffcb3e"/>
+      <stop offset="35%" stop-color="#ffb01d"/>
+      <stop offset="71%" stop-color="#ff9011"/>
+      <stop offset="100%" stop-color="#e66603"/>
+    </radialGradient>
+    <clipPath id="doughl3Clip"><path d="M93 380C99 429 151 464 190 449C216 436 201 398 187 353Z"/></clipPath>
+    <radialGradient id="l2" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(115 324) rotate(-18) scale(106 86)">
+      <stop offset="0%" stop-color="#ffdb58"/>
+      <stop offset="24%" stop-color="#ffcb33"/>
+      <stop offset="56%" stop-color="#ffad11"/>
+      <stop offset="85%" stop-color="#ff8707"/>
+      <stop offset="100%" stop-color="#ed6600"/>
+    </radialGradient>
+    <clipPath id="doughl2Clip"><path d="M60 300C55 358 68 405 102 413C115 414 113 388 143 377Q169 367 192 378C201 375 213 343 212 304L174 263Z"/></clipPath>
+    <radialGradient id="l1" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(123 229) rotate(31) scale(143 92)">
+      <stop offset="0%" stop-color="#ffdb58"/>
+      <stop offset="24%" stop-color="#ffcb33"/>
+      <stop offset="56%" stop-color="#ffad11"/>
+      <stop offset="85%" stop-color="#ff8707"/>
+      <stop offset="100%" stop-color="#ed6600"/>
+    </radialGradient>
+    <clipPath id="doughl1Clip"><path d="M71 200C92 163 161 185 201 224C249 272 253 306 219 330C206 338 201 316 174 303C137 285 83 278 62 319Q58 328 50 314C30 281 50 227 71 200Z"/></clipPath>
+  </defs>
+<g transform="translate(0 0)">
+  <g id="doughr3">
+    <path d="M365 209L417 132Q469 154 470 207C470 251 425 244 372 222Z" fill="url(#r3)"/>
+    <g clip-path="url(#doughr3Clip)">
+      <path d="M365 209L417 132Q469 154 470 207C470 251 425 244 372 222Z" fill="none" stroke="#ec6400" stroke-width="15" stroke-linejoin="round" opacity="0.54" filter="url(#fog)"/>
+      <path d="M365 209L417 132Q469 154 470 207C470 251 425 244 372 222Z" fill="none" stroke="#ffda4f" stroke-width="4" stroke-linejoin="round" opacity="0.36" filter="url(#edge)"/>
+      <path d="M374 216L432 140" fill="none" stroke="#d54a00" stroke-width="20" stroke-linejoin="round" opacity="0.66" filter="url(#fog)"/>
+      <path d="M374 216L432 140" fill="none" stroke="#eb5d00" stroke-width="7" stroke-linejoin="round" opacity="0.5" filter="url(#cast)"/>
+    </g>
+    <path d="M365 209L417 132Q469 154 470 207C470 251 425 244 372 222Z" fill="none" stroke="#f07a04" stroke-width="1.25" stroke-linejoin="round" opacity="0.66"/>
+  </g>
+  <g id="doughr2">
+    <path d="M317 85C364 75 447 106 431 149C417 186 403 188 389 218C382 233 357 236 317 230Z" fill="url(#r2)"/>
+    <g clip-path="url(#doughr2Clip)">
+      <path d="M317 85C364 75 447 106 431 149C417 186 403 188 389 218C382 233 357 236 317 230Z" fill="none" stroke="#ec6400" stroke-width="15" stroke-linejoin="round" opacity="0.54" filter="url(#fog)"/>
+      <path d="M317 85C364 75 447 106 431 149C417 186 403 188 389 218C382 233 357 236 317 230Z" fill="none" stroke="#ffda4f" stroke-width="4" stroke-linejoin="round" opacity="0.36" filter="url(#edge)"/>
+      <path d="M336 78Q368 156 328 237" fill="none" stroke="#d54a00" stroke-width="20" stroke-linejoin="round" opacity="0.66" filter="url(#fog)"/>
+      <path d="M336 78Q368 156 328 237" fill="none" stroke="#eb5d00" stroke-width="7" stroke-linejoin="round" opacity="0.5" filter="url(#cast)"/>
+      <path d="M382 187Q399 115 428 126Q407 131 382 187" fill="#fff5be" opacity=".60" filter="url(#cast)"/>
+    </g>
+    <path d="M317 85C364 75 447 106 431 149C417 186 403 188 389 218C382 233 357 236 317 230Z" fill="none" stroke="#f07a04" stroke-width="1.25" stroke-linejoin="round" opacity="0.66"/>
+  </g>
+  <g id="doughr1">
+    <path d="M199 87C260 53 332 49 345 87C365 143 365 224 328 244C304 257 269 262 244 264Z" fill="url(#r1)"/>
+    <g clip-path="url(#doughr1Clip)">
+      <path d="M199 87C260 53 332 49 345 87C365 143 365 224 328 244C304 257 269 262 244 264Z" fill="none" stroke="#ec6400" stroke-width="15" stroke-linejoin="round" opacity="0.54" filter="url(#fog)"/>
+      <path d="M199 87C260 53 332 49 345 87C365 143 365 224 328 244C304 257 269 262 244 264Z" fill="none" stroke="#ffda4f" stroke-width="4" stroke-linejoin="round" opacity="0.36" filter="url(#edge)"/>
+      <path d="M217 66C274 113 305 190 300 256" fill="none" stroke="#d54a00" stroke-width="20" stroke-linejoin="round" opacity="0.66" filter="url(#fog)"/>
+      <path d="M217 66C274 113 305 190 300 256" fill="none" stroke="#eb5d00" stroke-width="7" stroke-linejoin="round" opacity="0.5" filter="url(#cast)"/>
+      <path d="M310 76Q347 77 338 174Q331 96 310 76" fill="#fff5be" opacity=".60" filter="url(#cast)"/>
+    </g>
+    <path d="M199 87C260 53 332 49 345 87C365 143 365 224 328 244C304 257 269 262 244 264Z" fill="none" stroke="#f07a04" stroke-width="1.25" stroke-linejoin="round" opacity="0.66"/>
+  </g>
+  <g id="doughmiddle">
+    <path d="M77 199C53 167 117 77 197 66C225 62 236 70 254 94C281 130 311 205 305 244C302 266 268 294 235 299Z" fill="url(#middle)"/>
+    <g clip-path="url(#doughmiddleClip)">
+      <path d="M77 199C53 167 117 77 197 66C225 62 236 70 254 94C281 130 311 205 305 244C302 266 268 294 235 299Z" fill="none" stroke="#ec6400" stroke-width="15" stroke-linejoin="round" opacity="0.54" filter="url(#fog)"/>
+      <path d="M77 199C53 167 117 77 197 66C225 62 236 70 254 94C281 130 311 205 305 244C302 266 268 294 235 299Z" fill="none" stroke="#ffda4f" stroke-width="4" stroke-linejoin="round" opacity="0.36" filter="url(#edge)"/>
+      <path d="M63 194C114 145 241 232 244 314" fill="none" stroke="#d54a00" stroke-width="20" stroke-linejoin="round" opacity="0.66" filter="url(#fog)"/>
+      <path d="M63 194C114 145 241 232 244 314" fill="none" stroke="#eb5d00" stroke-width="7" stroke-linejoin="round" opacity="0.5" filter="url(#cast)"/>
+      <path d="M87 168C114 131 191 165 231 241C191 185 122 149 87 168" fill="#fff5be" opacity=".60" filter="url(#cast)"/>
+    </g>
+    <path d="M77 199C53 167 117 77 197 66C225 62 236 70 254 94C281 130 311 205 305 244C302 266 268 294 235 299Z" fill="none" stroke="#f07a04" stroke-width="1.25" stroke-linejoin="round" opacity="0.66"/>
+  </g>
+  <g id="doughl3">
+    <path d="M93 380C99 429 151 464 190 449C216 436 201 398 187 353Z" fill="url(#l3)"/>
+    <g clip-path="url(#doughl3Clip)">
+      <path d="M93 380C99 429 151 464 190 449C216 436 201 398 187 353Z" fill="none" stroke="#ec6400" stroke-width="15" stroke-linejoin="round" opacity="0.54" filter="url(#fog)"/>
+      <path d="M93 380C99 429 151 464 190 449C216 436 201 398 187 353Z" fill="none" stroke="#ffda4f" stroke-width="4" stroke-linejoin="round" opacity="0.36" filter="url(#edge)"/>
+      <path d="M100 411Q123 350 197 373" fill="none" stroke="#d54a00" stroke-width="20" stroke-linejoin="round" opacity="0.66" filter="url(#fog)"/>
+      <path d="M100 411Q123 350 197 373" fill="none" stroke="#eb5d00" stroke-width="7" stroke-linejoin="round" opacity="0.5" filter="url(#cast)"/>
+    </g>
+    <path d="M93 380C99 429 151 464 190 449C216 436 201 398 187 353Z" fill="none" stroke="#f07a04" stroke-width="1.25" stroke-linejoin="round" opacity="0.66"/>
+  </g>
+  <g id="doughl2">
+    <path d="M60 300C55 358 68 405 102 413C115 414 113 388 143 377Q169 367 192 378C201 375 213 343 212 304L174 263Z" fill="url(#l2)"/>
+    <g clip-path="url(#doughl2Clip)">
+      <path d="M60 300C55 358 68 405 102 413C115 414 113 388 143 377Q169 367 192 378C201 375 213 343 212 304L174 263Z" fill="none" stroke="#ec6400" stroke-width="15" stroke-linejoin="round" opacity="0.54" filter="url(#fog)"/>
+      <path d="M60 300C55 358 68 405 102 413C115 414 113 388 143 377Q169 367 192 378C201 375 213 343 212 304L174 263Z" fill="none" stroke="#ffda4f" stroke-width="4" stroke-linejoin="round" opacity="0.36" filter="url(#edge)"/>
+      <path d="M56 312C71 271 174 278 211 332" fill="none" stroke="#d54a00" stroke-width="20" stroke-linejoin="round" opacity="0.66" filter="url(#fog)"/>
+      <path d="M56 312C71 271 174 278 211 332" fill="none" stroke="#eb5d00" stroke-width="7" stroke-linejoin="round" opacity="0.5" filter="url(#cast)"/>
+      <path d="M99 389Q116 341 193 350Q132 350 99 389" fill="#fff5be" opacity=".60" filter="url(#cast)"/>
+    </g>
+    <path d="M60 300C55 358 68 405 102 413C115 414 113 388 143 377Q169 367 192 378C201 375 213 343 212 304L174 263Z" fill="none" stroke="#f07a04" stroke-width="1.25" stroke-linejoin="round" opacity="0.66"/>
+  </g>
+  <g id="doughl1">
+    <path d="M71 200C92 163 161 185 201 224C249 272 253 306 219 330C206 338 201 316 174 303C137 285 83 278 62 319Q58 328 50 314C30 281 50 227 71 200Z" fill="url(#l1)"/>
+    <g clip-path="url(#doughl1Clip)">
+      <path d="M71 200C92 163 161 185 201 224C249 272 253 306 219 330C206 338 201 316 174 303C137 285 83 278 62 319Q58 328 50 314C30 281 50 227 71 200Z" fill="none" stroke="#ec6400" stroke-width="15" stroke-linejoin="round" opacity="0.54" filter="url(#fog)"/>
+      <path d="M71 200C92 163 161 185 201 224C249 272 253 306 219 330C206 338 201 316 174 303C137 285 83 278 62 319Q58 328 50 314C30 281 50 227 71 200Z" fill="none" stroke="#ffda4f" stroke-width="4" stroke-linejoin="round" opacity="0.36" filter="url(#edge)"/>
+      <path d="M59 290C70 249 148 243 192 291C142 257 85 271 59 290" fill="#fff5be" opacity=".60" filter="url(#cast)"/>
+    </g>
+    <path d="M71 200C92 163 161 185 201 224C249 272 253 306 219 330C206 338 201 316 174 303C137 285 83 278 62 319Q58 328 50 314C30 281 50 227 71 200Z" fill="none" stroke="#f07a04" stroke-width="1.25" stroke-linejoin="round" opacity="0.66"/>
+  </g>
+</g>
+</svg>
