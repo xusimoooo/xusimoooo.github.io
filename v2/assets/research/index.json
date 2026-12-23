@@ -4,7 +4,7 @@
     "date": "2026-12-23",
     "category": "自动配色",
     "summary": "选一个主色，自动生成五色画板。",
-    "title": "颜色怎么调都好看🤩",
+    "title": "颜色怎么调都好看\u202f🤩",
     "intro": "指定一个主色，自动生成与它相配的五色画板。",
     "demo": "color",
     "blocks": [
@@ -39,7 +39,7 @@
     "date": "2026-12-23",
     "category": "拟物图标",
     "summary": "简化轮廓，用光影保留物件的质感。",
-    "title": "轻拟物图标风格🍎",
+    "title": "轻拟物图标风格\u202f🍎",
     "intro": "用高光和阴影，画出玻璃、金属与织物的质感。",
     "archive": "everyday-icons.zip",
     "vectors": true,
