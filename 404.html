@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Simo · Portfolio</title>
+  <style>
+    html, body {
+      margin: 0;
+      height: 100%;
+      background: #0b0c10;
+      color: #a1a1aa;
+      font: 14px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+    }
+    .wrap {
+      min-height: 100%;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      text-align: center;
+    }
+    .card[hidden] { display: none; }
+    .code {
+      font: 600 13px/1 ui-monospace, SFMono-Regular, monospace;
+      letter-spacing: 0.14em;
+      color: #71717a;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      font-weight: 500;
+      color: #f4f4f5;
+    }
+    p {
+      margin: 0 0 20px;
+      color: #8e8e96;
+      font-size: 13px;
+    }
+    a {
+      display: inline-block;
+      padding: 8px 18px;
+      border-radius: 999px;
+      border: 1px solid #27272a;
+      background: #141417;
+      color: #e4e4e7;
+      text-decoration: none;
+      font-size: 13px;
+    }
+    a:hover {
+      border-color: #52525b;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="card" id="nf" hidden>
+      <div class="code">404 · NOT FOUND</div>
+      <h1>链接不存在或已失效</h1>
+      <p>可返回作品集首页浏览公开内容。</p>
+      <a href="/">进入首页 ↗</a>
+    </div>
+  </main>
+  <script>
+    (async function () {
+      var nf = document.getElementById('nf');
+      var showNotFound = function () { if (nf) nf.hidden = false; };
+      var raw = (location.pathname || '').replace(/^\/+|\/+$/g, '');
+      var slug = raw.toLowerCase();
+      var reserved = { v2:1, api:1, assets:1, images:1, portfolio:1, ai:1, lead:1, index:1, '404':1 };
+
+      if (!slug || slug.indexOf('/') !== -1 || slug.indexOf('.') !== -1 ||
+          !/^[a-z0-9][a-z0-9_-]{0,31}$/.test(slug) || reserved[slug]) {
+        showNotFound();
+        return;
+      }
+
+      var ctrl = typeof AbortController === 'function' ? new AbortController() : null;
+      var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 4500);
+      try {
+        var res = await fetch('https://simoooo.vercel.app/api/insights', {
+          method: 'POST',
+          credentials: 'omit',
+          referrerPolicy: 'no-referrer',
+          body: JSON.stringify({ action: 'link_resolve', slug: slug }),
+          signal: ctrl ? ctrl.signal : undefined
+        });
+        clearTimeout(timer);
+        if (!res.ok) { showNotFound(); return; }
+        var data = await res.json();
+        if (data && data.ok && data.envelope) {
+          try {
+            sessionStorage.setItem('simo_entry_channel_v1', JSON.stringify({
+              tag: data.slug || slug,
+              label: data.label || '',
+              slugCode: slug,
+              envelope: data.envelope
+            }));
+          } catch (_) {}
+          location.replace('/' + (location.hash || ''));
+          return;
+        }
+      } catch (_) {
+        clearTimeout(timer);
+      }
+      showNotFound();
+    })();
+  </script>
+</body>
+</html>
