@@ -17,73 +17,30 @@
     { id: 'olive-green', label: '橄榄绿', note: 'Olive', hex: '#8fae5c' }
   ];
 
-  const DEFAULT_LYRICS = [
-    [8.26, 'I go through my routine'],
-    [10.25, 'From morning to the night'],
-    [15.75, 'I do my best to breathe'],
-    [18.15, 'And pass along the time'],
-    [22.45, 'I got a job, I got bills that I should'],
-    [24.99, 'Give a shit about'],
-    [26.25, 'And I got trash on the counters'],
-    [28.01, 'I should probably throw it out'],
-    [30.18, "And there's a sound in my engine"],
-    [32.03, "And it's getting pretty loud"],
-    [34.02, "I don't even notice"],
-    [36.55, 'All I ever think about is you'],
-    [38.96, 'And talk about you'],
-    [41.07, 'And dream about you'],
-    [43.99, 'A million other things'],
-    [45.39, 'That I should do'],
-    [46.83, 'Than talk about you'],
-    [48.63, 'And cry about you'],
-    [51.49, 'But all I ever think about is you'],
-    [55.78, 'You, you'],
-    [59.3, 'Oh all I ever think about is you'],
-    [63.31, 'You, you'],
-    [69.07, 'I picture where you are'],
-    [71.74, 'And try to put me there'],
-    [77.47, 'A morbid fantasy'],
-    [79.53, 'Leading nowhere'],
-    [83.86, 'I got some people who call me'],
-    [85.65, "But still I don't pick up the phone"],
-    [87.98, "I'm distracted in public, and"],
-    [89.87, "I'm depressed when I'm at home"],
-    [91.66, "I'm a mess at the moment"],
-    [93.37, 'Trying to get through this alone'],
-    [95.76, 'No matter where I go'],
-    [98.03, 'All I ever think about is you'],
-    [100.52, 'And talk about you'],
-    [102.45, 'And dream about you'],
-    [105.44, 'A million other things'],
-    [106.89, 'That I should do'],
-    [108.25, 'Than talk about you'],
-    [110.2, 'And cry about you'],
-    [112.82, 'But all I ever think about is you'],
-    [116.78, 'You, you'],
-    [120.73, 'Oh all I ever think about is you'],
-    [124.78, 'You, you'],
-    [128.46, 'All I ever think about is'],
-    [130.53, "Love don't ever disappear"],
-    [132.37, "Love don't ever die"],
-    [134.27, 'Searching for a piece of you'],
-    [136.15, "In someone else's eyes"],
-    [138.16, 'Thought that I was ready'],
-    [139.57, 'Yeah I thought that I was fine'],
-    [141.66, "But I'm not"],
-    [143.96, 'Cause all I ever think about is you'],
-    [147.23, 'You, you'],
-    [151.7, 'All I ever think about is you'],
-    [154.33, 'And talk about you'],
-    [156.25, 'And dream about you'],
-    [158.85, 'A million other things'],
-    [160.58, 'That I should do'],
-    [161.94, 'Than talk about you'],
-    [163.92, 'And cry about you'],
-    [166.85, 'Oh all I ever think about is you'],
-    [170.71, 'You, you'],
-    [174.59, 'Oh all I ever think about is you'],
-    [178.68, 'You, you']
-  ];
+  const USER_PRESET = {
+    uiTint: true,
+    bottomWave: false,
+    playheadEmit: true,
+    showLyrics: false,
+    dotScale: 0.70,
+    waveHeightScale: 0.25,
+    splashDensity: 0.60,
+    splashDuration: 1.70,
+    splashSize: 1.10,
+    splashWidth: 0.55,
+    splashOpacity: 0.92,
+    spread: 1.00,
+    density: 2.65,
+    rainWidth: 2.20,
+    sensitivity: 1.65,
+    glow: 0.65,
+    groundDim: 1.07,
+    bgScale: 1.30,
+    bgOffsetY: 0.03,
+    colorFollow: 1.0
+  };
+
+  const DEFAULT_LYRICS = [];
 
   const scriptCache = new Map();
   function loadScriptOnce(src) {
@@ -325,16 +282,33 @@
     let webglFailed = false;
     try {
       rain = RF.createRainEngine(rainCanvas, { width: RAIN_W, height: RAIN_H });
+      Object.assign(rain.params, {
+        splashDensity: USER_PRESET.splashDensity,
+        splashDuration: USER_PRESET.splashDuration,
+        splashSize: USER_PRESET.splashSize,
+        splashWidth: USER_PRESET.splashWidth,
+        splashOpacity: USER_PRESET.splashOpacity,
+        spread: USER_PRESET.spread,
+        density: USER_PRESET.density,
+        rainWidth: USER_PRESET.rainWidth,
+        sensitivity: USER_PRESET.sensitivity,
+        glow: USER_PRESET.glow,
+        groundDim: USER_PRESET.groundDim,
+        bgScale: USER_PRESET.bgScale,
+        bgOffsetY: USER_PRESET.bgOffsetY,
+        colorFollow: USER_PRESET.colorFollow
+      });
       rain.loadPlate(BASE + 'wet-asphalt-plate.jpg');
     } catch (err) {
       webglFailed = true;
       fallbackNotice.hidden = false;
-      options.onError?.('WebGL2 不可用，已切换为音频与歌词模式');
+      options.onError?.('WebGL2 不可用，已切换为音频模式');
     }
 
     const analyzer = RF.createAudioAnalyzer(audio);
     const scheme1 = S1.createScheme1Engine();
-    scheme1.setWaveHeightScale?.(1.0);
+    scheme1.setDotScale?.(USER_PRESET.dotScale);
+    scheme1.setWaveHeightScale?.(USER_PRESET.waveHeightScale);
     // Deliberately skip scheme1.loadDottedFont() to avoid loading the 6.6MB font.
 
     const overlayImg = new Image();
@@ -690,7 +664,7 @@
       const songDur = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 196;
       const songTime = audio.currentTime || 0;
 
-      const sig = analyzer.sample(playing, dt, animT, trackIndex, rain?.params?.sensitivity ?? 1.15);
+      const sig = analyzer.sample(playing, dt, animT, trackIndex, rain?.params?.sensitivity ?? USER_PRESET.sensitivity);
       curSig = sig;
 
       if (rain) {
@@ -715,22 +689,21 @@
         bands: null,
         isRealAudioDriven: Boolean(sig.liveAudio)
       };
-      scheme1.stepSparks?.(dt, animT, waveState, playing, true);
+      scheme1.stepSparks?.(dt, animT, waveState, playing, USER_PRESET.bottomWave);
 
       fxCtx.save();
       fxCtx.setTransform(UI_SCALE, 0, 0, UI_SCALE, 0, 0);
       fxCtx.clearRect(0, 0, DESIGN_W, DESIGN_H);
-      const activeTrack = tracks[trackIndex];
       scheme1.render(fxCtx, {
         songTime,
         songDur,
         animT,
         sig,
         playing,
-        uiTint: true,
-        bottomWave: true,
-        playheadEmit: true,
-        showLyrics: Boolean(activeTrack?.lyrics?.length)
+        uiTint: USER_PRESET.uiTint,
+        bottomWave: USER_PRESET.bottomWave,
+        playheadEmit: USER_PRESET.playheadEmit,
+        showLyrics: USER_PRESET.showLyrics
       });
       renderLiveProgressAndTime(fxCtx, songTime, songDur);
       fxCtx.restore();
